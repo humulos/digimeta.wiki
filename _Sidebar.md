@@ -1,3 +1,4 @@
-Category One
-Category Two
-Etc
+* Category One
+  * Subcategory
+* Category Two
+* Etc
