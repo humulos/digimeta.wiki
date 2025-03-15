@@ -1,4 +1,18 @@
-* Category One
-  * Subcategory
-* Category Two
-* Etc
+* Overviews
+  * Originals (1997-2000)
+  * Big Sprites (2002-2006)
+  * Small Screens (2005-2010)
+  * Moderns BW (2017-2021)
+  * Moderns Color (2021-Present)
+  * Digivices (Non-pets)
+  * Connectivity
+* 0NL1NE
+  * Communicators
+  * Software
+  * DigiROMs
+* Modding 
+  * Parts Swapping
+  * Painting / Dying
+  * Debug Modes
+  * Advanced Mods
+  * Content Mods
