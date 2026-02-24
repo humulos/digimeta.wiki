@@ -8,3 +8,8 @@ Some of these procedures, if not performed correctly, may render your device unu
 
 - Pendulum 20th:
   - [Version switching](https://github.com/humulos/digimeta/wiki/Pen20-version-switching)
+  - [Parts compatibility](https://github.com/humulos/digimeta/wiki/Pen20-compatible-parts)
+
+# Repairs
+
+- Parts information
