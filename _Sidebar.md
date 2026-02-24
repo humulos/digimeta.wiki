@@ -6,7 +6,7 @@
   * Moderns Color (2021-Present)
   * Digivices (Non-pets)
   * Connectivity
-* [0NL1NE](https://github.com/humulos/digimets/wiki/0NL1NE)
+* [0NL1NE](https://github.com/humulos/digimeta/wiki/0NL1NE)
   * [Communicators](https://github.com/humulos/digimeta/wiki/Communicators)
     * [Communicator compatibility](https://github.com/humulos/digimeta/wiki/Communicator-compatibility)
   * [Software](https://github.com/humulos/digimeta/wiki/Software)
