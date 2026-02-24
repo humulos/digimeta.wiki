@@ -8,7 +8,7 @@
   * Connectivity
 * 0NL1NE
   * [Communicators](https://github.com/humulos/digimeta/wiki/Communicators)
-    * [Communicator compatibility](https://github.com/humulos/digimeta/wiki/Compatibility-with-comunicators)
+    * [Communicator compatibility](https://github.com/humulos/digimeta/wiki/Communicator-compatibility)
   * [Software](https://github.com/humulos/digimeta/wiki/Software)
   * [DigiROMs](https://github.com/humulos/digimeta/wiki/DigiROMs)
 * Modding 
