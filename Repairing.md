@@ -15,4 +15,4 @@
 
 # Credits
 
-Thanks to Ray on Discord for documenting this.
+Thanks to rayjt9 for documenting this.
