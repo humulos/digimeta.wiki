@@ -10,7 +10,7 @@
   * [Communicators](https://github.com/humulos/digimeta/wiki/Communicators)
     * [Communicator compatibility](https://github.com/humulos/digimeta/wiki/Compatibility-with-comunicators)
   * Software
-  * DigiROMs
+  * [DigiROMs](https://github.com/humulos/digimeta/wiki/DigiROMs)
 * Modding 
   * Parts Swapping
   * Painting / Dying
