@@ -6,5 +6,5 @@ You can find more in-depth information [here](https://docs.google.com/document/d
 
 # Known devices
 
-- [Digital Monster](https://example.com) <!-- TODO -->
-- [Digimon Pendulum](https://example.com) <!-- TODO -->
+- [Digital Monster](https://example.com) //TODO
+- [Digimon Pendulum](https://example.com) //TODO
