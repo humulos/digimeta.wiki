@@ -6,10 +6,29 @@ Some of these procedures, if not performed correctly, may render your device unu
 
 # Device guides
 
-- Pendulum 20th:
+- Digital Monster
+  - [Parts information](https://github.com/humulos/digimeta/wiki/Repairing)
+
+- Digimon Pendulum
+  - [Parts information](https://github.com/humulos/digimeta/wiki/Repairing)
+
+- Pendulum 20th
   - [Version switching](https://github.com/humulos/digimeta/wiki/Pen20-version-switching)
   - [Parts compatibility](https://github.com/humulos/digimeta/wiki/Pen20-compatible-parts)
+
+- Pendulum Z
+  - [Parts compatibility](https://github.com/humulos/digimeta/wiki/Pen20-compatible-parts)
+
+- Digimon Ver 20th
+  - [Backlight mod](https://github.com/humulos/digimeta/wiki/EngModern-backlight-mod)
+
+- Digimon X:
+  - [Backlight mod](https://github.com/humulos/digimeta/wiki/EngModern-backlight-mod)
+
+- Digital Monster Color
+  - [General modding information](https://github.com/humulos/digimeta/wiki/DMC-general-modding-info)
 
 # Repairs
 
 - [Parts information](https://github.com/humulos/digimeta/wiki/Repairing)
+- [3D printable parts](https://github.com/humulos/digimeta/wiki/Printable-parts)
