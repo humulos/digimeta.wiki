@@ -12,3 +12,7 @@
 
 ## Other devices:
 - Digimon Analyzer main capacitor: 100μF 10v, 5mm(dia)x11mm.
+
+# Credits
+
+Thanks to Ray on Discord for documenting this.
