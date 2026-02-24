@@ -12,4 +12,4 @@ Some of these procedures, if not performed correctly, may render your device unu
 
 # Repairs
 
-- Parts information
+- [Parts information](https://github.com/humulos/digimeta/wiki/Repairing)
