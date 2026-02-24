@@ -11,7 +11,7 @@
     * [Communicator compatibility](https://github.com/humulos/digimeta/wiki/Communicator-compatibility)
   * [Software](https://github.com/humulos/digimeta/wiki/Software)
   * [DigiROMs](https://github.com/humulos/digimeta/wiki/DigiROMs)
-* Modding 
+* [Modding](https://github.com/humulos/digimeta/wiki/Modding)
   * Parts Swapping
   * Painting / Dying
   * Debug Modes
