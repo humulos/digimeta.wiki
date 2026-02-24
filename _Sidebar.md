@@ -1,3 +1,6 @@
+* Terminology
+  * [Device abbreviations](https://github.com/humulos/digimeta/wiki/Device-glossary)
+  * [Japanese terms](https://github.com/humulos/digimeta/wiki/Japanese-glossary)
 * Overviews
   * Originals (1997-2000)
   * Big Sprites (2002-2006)
