@@ -7,7 +7,8 @@
   * Digivices (Non-pets)
   * Connectivity
 * 0NL1NE
-  * Communicators
+  * [Communicators](https://github.com/humulos/digimeta/wiki/Communicators)
+    * [Communicator compatibility](https://github.com/humulos/digimeta/wiki/Compatibility-with-comunicators)
   * Software
   * DigiROMs
 * Modding 
